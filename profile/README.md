@@ -24,6 +24,16 @@ that keep production safe.
 
 → [Kayron Automation showcase](https://github.com/kayron-labs/kayron-automation-showcase)
 
+### Rack
+One role-based mobile app for personal trainers and their clients: sessions, packages, cash
+payments, homework, progress and messaging — with privacy enforced on the server.
+
+- **Mobile app:** Expo SDK 58, React Native (New Architecture), TypeScript (strict)
+- **Backend:** Supabase (Postgres + row-level security, Auth, Realtime, Edge Functions)
+- **Status:** in early development
+
+→ [Rack showcase](https://github.com/kayron-labs/rack-showcase)
+
 ## How we work
 
 - **Decisions are written down.** Architecture Decision Records (ADRs) bind the code; a change
