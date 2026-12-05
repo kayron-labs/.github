@@ -34,6 +34,13 @@ payments, homework, progress and messaging — with privacy enforced on the serv
 
 → [Rack showcase](https://github.com/kayron-labs/rack-showcase)
 
+### Kirkit (Kilim Grid)
+A block-placement puzzle where you weave a kilim instead of clearing rows, built on our own
+reusable mobile game engine (TypeScript, Phaser 4, Capacitor) with generated levels that are
+proven solvable before they ship.
+
+→ [Kirkit showcase](https://github.com/kayron-labs/kirkit-showcase)
+
 ## How we work
 
 - **Decisions are written down.** Architecture Decision Records (ADRs) bind the code; a change
